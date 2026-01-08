@@ -1,0 +1,14 @@
+# Front
+front/node_modules
+front/.next
+front/.env*
+  
+# Strapi
+cms/node_modules
+cms/.cache
+cms/build
+cms/.tmp
+cms/.env*
+
+# OS / Editor
+.vscode
